@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tawupindustries.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tawupindustries.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tawupindustries.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tawupindustries.com/"/>
+  </url>
+  <url>
+    <loc>https://tawupindustries.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tawupindustries.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tawupindustries.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tawupindustries.com/"/>
+  </url>
+  <url>
+    <loc>https://tawupindustries.com/communications.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tawupindustries.com/communications.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tawupindustries.com/fr/communication.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tawupindustries.com/communications.html"/>
+  </url>
+  <url>
+    <loc>https://tawupindustries.com/fr/communication.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tawupindustries.com/communications.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tawupindustries.com/fr/communication.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tawupindustries.com/communications.html"/>
+  </url>
+  <url>
+    <loc>https://tawupindustries.com/photography.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tawupindustries.com/photography.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tawupindustries.com/fr/photographie.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tawupindustries.com/photography.html"/>
+  </url>
+  <url>
+    <loc>https://tawupindustries.com/fr/photographie.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tawupindustries.com/photography.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tawupindustries.com/fr/photographie.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tawupindustries.com/photography.html"/>
+  </url>
+  <url>
+    <loc>https://tawupindustries.com/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tawupindustries.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tawupindustries.com/fr/a-propos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tawupindustries.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://tawupindustries.com/fr/a-propos.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tawupindustries.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tawupindustries.com/fr/a-propos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tawupindustries.com/about.html"/>
+  </url>
+</urlset>
